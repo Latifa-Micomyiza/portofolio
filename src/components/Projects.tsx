@@ -26,17 +26,7 @@ const Projects: React.FC = () => {
         "https://www.figma.com/design/XpWEDPNnWIun0hES6Q4T2v/Gallery?node-id=0-1&t=l2rV9t9Vy6HiYlHQ-1",
       sourceCode: "https://github.com/AngeleMarie/Galileop", // no source code link provided
     },
-      {
-      title: "Smart Parking with AI & IoT",
-      description:
-        "A real-time parking system integrating embedded devices, YOLOv8 for license plate detection, and PayPress for seamless payments. Includes automated gates and distance sensors.",
-      image:
-        "https://da28rauy2a860.cloudfront.net/outdoordesign.com.au/contents/5864/20180306102902_889.jpg?auto=compress&cs=tinysrgb&w=600",
-      tags: ["YOLOv8", "Embedded C", "Python", "Blender"],
-      featured: true,
-      liveDemo: "#",
-      sourceCode: "https://github.com/AngeleMarie/pms",
-    },
+    
   
     {
       title: "Spotify Listening Insights",

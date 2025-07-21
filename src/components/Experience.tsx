@@ -16,13 +16,13 @@ const Experience: React.FC = () => {
     },
     {
       title: "Backend Developer",
-      company: "PayPress",
+      company: "RMC",
       period: "2023 - 2024",
       description:
-        "Developed robust APIs and integrated mobile money payment systems for a cross-platform expense tracking app.",
+        "Developed robust APIs and integrated systems for a cross-platform Rwanda Muslim Community app.",
       color: "from-gray-700 to-indigo-500",
       icon: "💻",
-      url: "https://paypress.vercel.app/",
+      url: "https://rmc-eosin.vercel.app/",
     },
   ];
 
