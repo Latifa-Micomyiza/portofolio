@@ -21,6 +21,12 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const newTheme = !isDark;
     setIsDark(newTheme);
     localStorage.setItem('portfolio-theme', newTheme ? 'dark' : 'light');
+    
+    // Add smooth transition effect
+    document.documentElement.style.transition = 'all 0.3s ease-in-out';
+    setTimeout(() => {
+      document.documentElement.style.transition = '';
+    }, 300);
   };
 
   return (

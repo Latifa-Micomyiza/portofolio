@@ -1,46 +1,38 @@
 import React from 'react';
-import { ExternalLink, Github, Star } from 'lucide-react';
+import { Github, Star } from 'lucide-react';
 
 const Projects: React.FC = () => {
   const projects = [
-      {
-      title: "Paypress -Transaction Management",
-      description:
-        "A production-ready online store with real-time inventory, Stripe payment integration, and admin dashboard for order and analytics tracking.",
-      image:
-        "https://www.superiorpress.com/hubfs/Copy%20of%20Our%20Evolution%20Tracks%20a%20Century%20of%20Innovation.png?auto=compress&cs=tinysrgb&w=600",
-      tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-      featured: false,
-      liveDemo: "https://paypress.vercel.app/",
-      sourceCode: "https://github.com/AngeleMarie/paypress",
-    },
-     {
-      title: "Ingenzi Mobile App",
-      description:
-        "A beautifully crafted mobile platform that empowers Rwandan artists to showcase and sell their artwork in a modern digital gallery. Designed for seamless browsing, secure purchases, and storytelling through art.",
-      image:
-        "https://static.wixstatic.com/media/038e2a_aa81d262ae664fcabf28758545d3a5ae~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/038e2a_aa81d262ae664fcabf28758545d3a5ae~mv2.jpg?auto=compress&cs=tinysrgb&w=600",
-      tags: ["React Native", "Firebase", "Expo", "TailwindCSS"],
-      featured: true,
-      liveDemo:
-        "https://www.figma.com/design/XpWEDPNnWIun0hES6Q4T2v/Gallery?node-id=0-1&t=l2rV9t9Vy6HiYlHQ-1",
-      sourceCode: "https://github.com/AngeleMarie/Galileop", // no source code link provided
-    },
-    
-  
     {
-      title: "Spotify Listening Insights",
+      title: "AgriNExa - Smart Agriculture Platform",
       description:
-        "An interactive dashboard that tracks Spotify user data and visualizes listening patterns using dynamic charts. Highlights include top genres, audio features, and personalized trends.",
+        "An innovative agri-tech project that combines IoT sensors with seamless mobile experience, allowing farmers to obtain real-time soil data and make data-driven, precise decisions for optimal crop yield and sustainable farming practices.",
       image:
-        "https://montrealethics.ai/wp-content/uploads/2022/05/alexander-shatov-JlO3-oY5ZlQ-unsplash-scaled.jpg?auto=compress&cs=tinysrgb&w=600",
-      tags: ["React", "Node.js", "Spotify API", "Chart.js"],
+        "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=compress&cs=tinysrgb&w=600",
+      tags: ["IoT", "React.js", "Node.js", "Machine Learning", "Mobile App"],
       featured: true,
-      liveDemo: "#", // No live demo link provided
-      sourceCode: "https://github.com/AngeleMarie/spotify",
+      sourceCode: "#",
     },
-  
-   
+    {
+      title: "Rofand - AI-Powered Document Recovery",
+      description:
+        "An all-in-one intelligent system that helps users find and relocate their lost documents. Powered by advanced AI algorithms and intensive search capabilities, it provides a seamless document management and recovery experience.",
+      image:
+        "https://images.unsplash.com/photo-1488229297570-58520851e868?auto=compress&cs=tinysrgb&w=600",
+      tags: ["AI", "FastAPI", "Django", "Computer Vision", "Search Algorithms"],
+      featured: true,
+      sourceCode: "#",
+    },
+    {
+      title: "Digital Heritage Platform - System Analysis",
+      description:
+        "Comprehensive system analysis and optimization for a digital heritage platform. As a digital analyst, I analyzed system performance, identified bottlenecks, implemented machine learning models for data processing, and enhanced user experience through data-driven insights and recommendations.",
+      image:
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=compress&cs=tinysrgb&w=600",
+      tags: ["System Analysis", "Machine Learning", "Data Analysis", "Performance Optimization"],
+      featured: false,
+      sourceCode: "#",
+    },
   ];
 
   return (
@@ -89,21 +81,12 @@ const Projects: React.FC = () => {
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <a
-                    href={project.liveDemo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg hover:shadow-lg hover:shadow-purple-500/25 transition-all duration-300 hover:-translate-y-0.5"
-                  >
-                    <ExternalLink className="w-4 h-4" />
-                    Live Demo
-                  </a>
                   {project.sourceCode !== "#" ? (
                     <a
                       href={project.sourceCode}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-6 py-3 border-2 border-purple-600 text-purple-600 dark:text-purple-400 rounded-lg hover:bg-purple-600 hover:text-white transition-all duration-300"
+                      className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg hover:shadow-lg hover:shadow-purple-500/25 transition-all duration-300 hover:-translate-y-0.5"
                     >
                       <Github className="w-4 h-4" />
                       Source Code

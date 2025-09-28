@@ -5,24 +5,34 @@ import SkillsImage from '../assets/skills.png'; // adjust path as needed
 const Experience: React.FC = () => {
   const experiences = [
     {
-      title: "Frontend Developer & UI/UX Designer",
-      company: "AgriOrganic",
-      period: "2022 - 2023",
-      description:
-        "Designed and developed user-friendly interfaces for an organic farming marketplace platform, ensuring responsive and engaging user experiences.",
-      color: "from-green-500 to-lime-500",
-      icon: "🌿",
-      url: "https://agriorganic-fe.vercel.app/",
-    },
-    {
-      title: "Backend Developer",
-      company: "RMC",
+      title: "System Analyst & AI Engineer",
+      company: "Digital Heritage Platform",
       period: "2023 - 2024",
       description:
-        "Developed robust APIs and integrated systems for a cross-platform Rwanda Muslim Community app.",
-      color: "from-gray-700 to-indigo-500",
-      icon: "💻",
-      url: "https://rmc-eosin.vercel.app/",
+        "Conducted comprehensive system analysis, implemented machine learning models for data processing, and optimized platform performance. Analyzed user behavior patterns and provided data-driven recommendations for system improvements.",
+      color: "from-purple-500 to-indigo-500",
+      icon: "🧠",
+      url: "#",
+    },
+    {
+      title: "Embedded Systems Engineer",
+      company: "AgriNExa Project",
+      period: "2023 - 2024",
+      description:
+        "Developed an innovative agri-tech platform combining IoT sensors with mobile applications. Built real-time data processing systems and machine learning models for soil analysis and crop optimization.",
+      color: "from-green-500 to-emerald-500",
+      icon: "🌱",
+      url: "#",
+    },
+    {
+      title: "AI/ML Engineer",
+      company: "Rofand Project",
+      period: "2023 - 2024",
+      description:
+        "Designed and implemented AI-powered document recovery system using computer vision and advanced search algorithms. Built intelligent document classification and retrieval mechanisms.",
+      color: "from-blue-500 to-cyan-500",
+      icon: "🔍",
+      url: "#",
     },
   ];
 

@@ -67,7 +67,7 @@ const Contact: React.FC = () => {
                 </div>
                 <div>
                   <p className="font-medium text-gray-900 dark:text-white">Email</p>
-                  <p className="text-gray-600 dark:text-gray-400">asifiwemarie2006@gmail.com</p>
+                  <p className="text-gray-600 dark:text-gray-400">milatifa481@gmail.com</p>
                 </div>
               </div>
 
@@ -77,7 +77,7 @@ const Contact: React.FC = () => {
                 </div>
                 <div>
                   <p className="font-medium text-gray-900 dark:text-white">Phone</p>
-                  <p className="text-gray-600 dark:text-gray-400">+(250)  79897-8831</p>
+                  <p className="text-gray-600 dark:text-gray-400">+250 78117311</p>
                 </div>
               </div>
 
@@ -96,7 +96,7 @@ const Contact: React.FC = () => {
          {/* Social Links */}
 <div className="flex space-x-4 pt-6">
   <a
-    href="https://github.com/AngeleMarie"
+    href="https://github.com/Latifa-Micomyiza"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="GitHub"
@@ -106,23 +106,13 @@ const Contact: React.FC = () => {
   </a>
 
   <a
-    href="https://www.linkedin.com/in/asifiwe-marie-angelle-b6b98b328/"
+    href="https://www.linkedin.com/in/latifa-micomyiza/"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="LinkedIn"
     className="w-12 h-12 bg-gradient-to-r from-purple-600/10 to-blue-600/10 backdrop-blur-lg rounded-lg border border-purple-600/20 flex items-center justify-center hover:from-purple-600 hover:to-blue-600 hover:text-white transition-all duration-300 hover:-translate-y-1"
   >
     <span className="text-lg">💼</span>
-  </a>
-
-  <a
-    href="https://x.com/ange_larma"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Twitter"
-    className="w-12 h-12 bg-gradient-to-r from-purple-600/10 to-blue-600/10 backdrop-blur-lg rounded-lg border border-purple-600/20 flex items-center justify-center hover:from-purple-600 hover:to-blue-600 hover:text-white transition-all duration-300 hover:-translate-y-1"
-  >
-    <span className="text-lg">🐦</span>
   </a>
 </div>
 

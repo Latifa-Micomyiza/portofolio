@@ -12,13 +12,13 @@ const Hero: React.FC = () => {
           <div className="w-64 h-64 mx-auto mb-6 rounded-full overflow-hidden border-4 border-purple-500 shadow-lg">
             <img
               src={MehImage}
-              alt="Angele Marie"
+              alt="Latifa Micomyiza"
               className="w-full h-full object-cover"
             />
           </div>
 
           <p className="text-gray-600 dark:text-gray-400 mb-2 text-lg">
-            Hello👋 I Am <span className="text-purple-600 dark:text-purple-400 font-semibold">Angele Marie</span>
+            Hello👋 I Am <span className="text-purple-600 dark:text-purple-400 font-semibold">Latifa Micomyiza</span>
           </p>
         </div>
 
@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
           <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
             I'm a{' '}
             <TypewriterEffect 
-              text={["Software Engineer", "UI/UX Designer", "Software Developer"]}
+              text={["Software Engineer", "AI/ML Engineer", "Embedded Systems Engineer", "System Analyst"]}
               delay={150}
               className="text-purple-600 dark:text-purple-400"
             />
@@ -44,9 +44,9 @@ const Hero: React.FC = () => {
         {/* Summary */}
         <div className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed">
           <p>
-            A UI/UX designer and software developer - functioning in the industry for 3+ years now. 
-            I make meaningful and delightful digital products that create an equilibrium 
-            between user needs and business goals.
+            A passionate software engineer and AI enthusiast recently graduated from Rwanda Coding Academy. 
+            I specialize in building intelligent systems that combine IoT, machine learning, and seamless user experiences 
+            to solve real-world problems and drive innovation.
           </p>
         </div>
         
